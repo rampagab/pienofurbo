@@ -93,6 +93,15 @@ scripts/build_logos.py  → data/logos/
 Dati utente solo in `localStorage` con prefisso `carburanti:`: impostazioni, luoghi, auto, gruppi di spesa, dati di pagamento.
 Il Worker limita il CORS a `https://rampagab.github.io` e `http://localhost:8765`, usa la Cache API e non salva in cache le risposte con `success:false`.
 
+## 6b. Cosa dicono gli utenti
+
+Prime 10 risposte al questionario (28/11/2026), dettagli in `docs/ricerca/2026-11-questionario.md`. Indizi, non prove:
+- il fastidio n. 1 è il **traffico**, ma navigano già con Google Maps o Waze;
+- vogliono essere **avvisati** (promemoria delle scadenze: 7 su 10), con pochi dati e poche notifiche;
+- interessa più il **costo totale del viaggio** che il distributore più economico;
+- le **spese** le tengono a memoria: niente nota spese o rimborsi;
+- gratis vero, senza pubblicità e senza account.
+
 ## 7. Limiti e questioni aperte
 
 - **Traffico in tempo reale:** serve una chiave (TomTom o HERE). Da decidere.
