@@ -16,7 +16,7 @@ Si chiama **«Pieno furbo»**. Il codice è nel repository pubblico `rampagab/pi
 - **Nessuna chiave, token o segreto** nel codice o nel repository. Se un servizio ne richiede una, si decide prima insieme (per esempio TomTom o HERE per il traffico).
 - **Costo zero:** Cloudflare Workers Free (100.000 richieste al giorno), GitHub Actions e GitHub Pages.
 - Interfaccia **in italiano**, prezzi in € con **3 decimali**.
-- **Conferma prima di ogni push o pubblicazione.**
+- **Pubblicazione in autonomia** (dal 30/11/2026): Claude fa push, pull request e merge da solo con i controlli verdi.
 - Dal 27/11/2026: **Vite + TypeScript** (vedi `docs/decisioni/0001-vite-typescript.md`).
 
 ## 3. Funzionalità già fatte (nel prototipo)
