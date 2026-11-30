@@ -16,7 +16,7 @@ Si chiama **«Pieno furbo»**. Il codice è nel repository pubblico `rampagab/pi
 - **Nessuna chiave, token o segreto** nel codice o nel repository. Se un servizio ne richiede una, si decide prima insieme (per esempio TomTom o HERE per il traffico).
 - **Costo zero:** Cloudflare Workers Free (100.000 richieste al giorno), GitHub Actions e GitHub Pages.
 - Interfaccia **in italiano**, prezzi in € con **3 decimali**.
-- **Conferma prima di ogni push o pubblicazione.**
+- **Pubblicazione in autonomia** (dal 30/11/2026): Claude fa push, pull request e merge da solo con i controlli verdi.
 - Dal 27/11/2026: **Vite + TypeScript** (vedi `docs/decisioni/0001-vite-typescript.md`).
 
 ## 3. Funzionalità già fatte (nel prototipo)
@@ -92,6 +92,15 @@ scripts/build_logos.py  → data/logos/
 ```
 Dati utente solo in `localStorage` con prefisso `carburanti:`: impostazioni, luoghi, auto, gruppi di spesa, dati di pagamento.
 Il Worker limita il CORS a `https://rampagab.github.io` e `http://localhost:8765`, usa la Cache API e non salva in cache le risposte con `success:false`.
+
+## 6b. Cosa dicono gli utenti
+
+Prime 10 risposte al questionario (28/11/2026), dettagli in `docs/ricerca/2026-11-questionario.md`. Indizi, non prove:
+- il fastidio n. 1 è il **traffico**, ma navigano già con Google Maps o Waze;
+- vogliono essere **avvisati** (promemoria delle scadenze: 7 su 10), con pochi dati e poche notifiche;
+- interessa più il **costo totale del viaggio** che il distributore più economico;
+- le **spese** le tengono a memoria: niente nota spese o rimborsi;
+- gratis vero, senza pubblicità e senza account.
 
 ## 7. Limiti e questioni aperte
 

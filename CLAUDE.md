@@ -7,7 +7,7 @@ Contesto completo: `docs/CONTESTO.md`. Struttura: `docs/ARCHITETTURA.md`. Come l
 - **Nessuna chiave, token o segreto** nel codice o nel repository. Se un servizio ne vuole una: fermati e chiedi.
 - **Costo zero:** GitHub Pages + Actions, Cloudflare Workers Free.
 - Interfaccia **in italiano**, testi brevi. Prezzi in € con **3 decimali**.
-- **Chiedi conferma prima di ogni push su `main`** e prima di ogni pubblicazione. Sui branch di lavoro puoi fare push.
+- **Pubblica in autonomia** (decisione di Gabriele, 30/11/2026): push sul branch, pull request e, con i controlli verdi, **merge su `main` senza chiedere**. Il merge pubblica sito e Worker. Fermati e chiedi solo per chiavi, costi, servizi nuovi o azioni irreversibili sui dati degli utenti.
 - Le chiavi di `localStorage` hanno il prefisso `carburanti:`: **non cambiarlo**, gli utenti perderebbero auto, luoghi e spese.
 - Rispetta i limiti dei servizi gratuiti (OSRM, Nominatim, Photon): poche richieste, in cache, mai a raffica.
 
